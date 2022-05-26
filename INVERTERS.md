@@ -3,7 +3,7 @@ Your inverters have to be registered to the system. Open the page inverters, cli
 The serial nr is important and has 12 characters. Check how many panels you have connected to the inverter. 
 Now click save, the inverter will be saved and the ESP-ECU reboots. 
 ## pairing
-The inverter must be binded to the Zigbee network. When you go back to the menu 'inverters' you can see which inverters are registered. In the status field you can also see if they are paired. When paired there is an id in this field, e.g. 0x12AB. 
+The inverter must be binded (paired) to the Zigbee network. When you go back to the menu 'inverters' you can see which inverters are registered. In the status field you can also see if they are paired. When paired there is an id in this field, e.g. 0x12AB. 
 
 To the left you'l see a button 'pair'. If you click this, the pairing process starts.<br>
 Tip: You can open a second instance of the webinterface and go to the console. The pairing process is displayed there. Type 10;diag to see all info.
