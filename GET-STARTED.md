@@ -1,0 +1,9 @@
+# GET STARTED
+## connect to wifi network
+If your device is powered the first time, the led lights up continuously. This means that it is not connected to a network and an accesspoint is opened. Open the network settings on a pc/laptop/smartphone and connect to a network 'ESP-ECU'. When prompted for a passwd this is 123456789 When connected, open a webbrowser and go to '192.168.4.1
+Now you'l get a form where you can fill-up your wifi credentials and your user password. (this is standard 000). Follow the on-line instructions, when done your ESP-ECU is connected. The led flashes 3 times at reboot and stays off, this means that there is a wifi connection. Now connect your pc/laptop/smartphone back to your wifi. You can browse to the address of the ESP-ECU.
+
+## settings
+For the timekeeping it is important to provide your geographical position (google this up) and fill this up in the page 'time config'. The offset to GMT is also needed, in Central Europe this is +60. When DST applies in your country, check that. Now click save. In the menu item 'settings' you should provide some data too, click help for more information. Your ESP-ECU has an id in the Zigbee network that has 12 hexadecimal characters (0123456780ABCDE). The standard id will work.
+## Zigbee coordinator
+When your Zigbee module is equipped with the right firmware and correctly wired, the coordinator wil be initialized during the boot of the ESP. Wether this is successful or not, you can check in the log or in the console (10;health).
