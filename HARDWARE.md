@@ -1,3 +1,4 @@
+
 ## The ESP 
 This is the micro cpu that connects to the user via wifi, and to the Zigbee module via serial. All zigbee commands come from the ESP and are broadcasted by the zigbee radio module.
 
@@ -28,3 +29,4 @@ p02 -> d7<br>
 rst -> d5<br>
 vcc -> 3.3V<br>
 gnd -> gnd<br>
+![minhw](https://user-images.githubusercontent.com/12282915/170528958-0b60453e-729c-41cb-9198-3b2f78780f35.jpg)
