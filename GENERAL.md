@@ -10,4 +10,19 @@ At boot this coordinator is initialized with a series of zigbee commands, and sh
 
 ## polling
 The Coordinator sends with a frequency of 5 minutes a data request to the inverter(s). The Inverter should answer with the data. This data is decrypted and recalculated by the system and displayed on the webpage.
- 
+## LED signals 
+You can connect an external led to the ESP, this has the same behaviour as the blue on-board LED.
+When the LED is:<br>
+- continuously on: An accespoint has been opened.<br>
+- flashes 3 times at boot: Wifi connected.<br>
+- flashes once: Polling is done<br>
+- flashes serveral times: zigbee is initialized<br>
+- goes on when pushing the button: reboot when button released.<br>
+- goes on and off when pusshing the button: Drop wifi and start AP<br> 
+ ## button
+You can connect an external tactile switch to the ESP, this has the same behaviour as the on-board flash button.
+### reboot 
+When you continuously push the button, the LED goes on after a few moments.
+If you release it then, the ESP-ECU will reboot.<br>
+### open accesspoint 
+If you keep pressing the button the LED goes off again. If you relase the button now, the ESP-ECU will drop the wifi credentials and reboots into the accesspoint.<br>
