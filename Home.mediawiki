@@ -1,1 +1,2 @@
-Welcome to the ESP-ECU wiki!
+Welcome to the ESP-ECU wiki! 
+This document will explain the working of the ESP-ECU and how to build / use it
