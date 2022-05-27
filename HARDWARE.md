@@ -1,4 +1,6 @@
-
+## building it
+The whole device consists of an ESP8266 mcu (nodeMcu, ds2 or simular), a zigbee module (cc2530 cc2531), a power supply and some wires. You connect them together according to the diagram below. Optional you can connect an LED and a tactile button. This is convenient when you put the device in a housing. 
+![ECU-SOLAR_WIRING](https://user-images.githubusercontent.com/12282915/170708991-3b9c21b3-252c-45c1-9f65-95220d7efa53.jpg) 
 ## The ESP 
 This is the micro cpu that connects to the user via wifi, and to the Zigbee module via serial. All zigbee commands come from the ESP and are broadcasted by the zigbee radio module.
 
