@@ -2,9 +2,9 @@
 ## The ESP 
 This is the micro cpu that connects to the user via wifi, and to the Zigbee module via serial. All zigbee commands come from the ESP and are broadcasted by the zigbee radio module.
 
-On the ESP a software is running which needs to be flashed to it. 
+On the ESP a software is running which needs to be flashed to it. Use an ESP that is cleaned form wifi credentials and filesystem. Or a new one.
 The software is packed in a binary file (e.g. ESP-ECU-9_4.bin). This file should be flashed on the ESP. How to do that is explained in a lot of articles on the web, there is also a manual in the readMe.txt. 
-The software is only flashed once. Future updates are very convenient via O.T.A. 
+The software only needs to be flashed once. Future updates are very convenient via O.T.A. 
 ## The Zigbeemodule
 This is the component that talks wireless to the inverter via Zigbee. It translates the serial commands from the ESP to a zigbee broadcast for the inverters and receives the answers.
 Also on this component a software is running that should be flashed on it.
