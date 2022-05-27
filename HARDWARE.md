@@ -4,7 +4,7 @@ The whole device consists of an ESP8266 mcu (nodeMcu, ds2 or simular), a zigbee 
 ## The ESP 
 This is the micro cpu that connects to the user via wifi, and to the Zigbee module via serial. All zigbee commands come from the ESP and are broadcasted by the zigbee radio module.
 
-On the ESP a software is running which needs to be flashed to it. Use an ESP that is cleaned form wifi credentials and filesystem. Or a new one.
+On the ESP a software is running which needs to be flashed to it. Use an ESP that is cleaned from wifi credentials and filesystem. Or a new one.
 The software is packed in a binary file (e.g. ESP-ECU-9_4.bin). This file should be flashed on the ESP. How to do that is explained in a lot of articles on the web, there is also a manual in the readMe.txt. 
 The software only needs to be flashed once. Future updates are very convenient via O.T.A. 
 ## The Zigbeemodule
