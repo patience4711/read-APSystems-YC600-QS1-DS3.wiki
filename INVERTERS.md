@@ -11,6 +11,6 @@ Tip: You can open a second instance of the webinterface and go to the console. T
 The automatic polling is done with an interval of 5 minutes. The coordinator sends a command to the paired inverter and gets an answer. This answer contains an amount of general values, like temperature, AC frequency and voltage. Furthermore the values per channel like dc voltage/current and generated energy. 
 When we know the generated energy (Wh) in 5 minutes, the system calculates the power(W).
 All these values are displayed in the webinterface.
-##polling on demand
+## polling on demand
 When the automatic polling is unchecked, you can poll manually. If you send http://ip_of_esp-ecu?POLL=0, inverter0 gets polled.
 Or via a mosquitto message to the intopic '{"POLL":0}' to poll inverter 0.
