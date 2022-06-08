@@ -15,5 +15,5 @@ All these values are displayed in the webinterface.
 When the automatic polling is unchecked, you can poll manually. If you send http://ip_of_esp-ecu?POLL=0, inverter0 gets polled.
 Or via a mosquitto message to the intopic '{"POLL":0}' to poll inverter 0.
 ## inverter resets
-When the inverter gets not enough light it stops working. This can happen due to a solar eclipse or a very dark shower. Also during twilight this can happen on very cloudy days. And ofcourse at sunset. If the inverter restarts when the lightconditions have improved, the energy value is reset to null.
-Because the shown value of produced energy in the frontpage is the sum of all increases, this value is still correct after an inverter reset.
+When the inverter gets not enough light it stops working. This can happen due to a solar eclipse or a very dark shower. Also during twilight this can happen on very cloudy days. And of course at sunset. If the inverter restarts when the lightconditions have improved, the energy value is reset to null.
+Because the shown value of produced energy in the frontpage is the sum of all increases of this day, this value is still correct after an inverter reset.
