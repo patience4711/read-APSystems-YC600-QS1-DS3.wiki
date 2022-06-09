@@ -1,5 +1,11 @@
-## building it
-The whole device consists of an ESP8266 mcu (nodeMcu, ds2 or simular), a zigbee module (cc2530 cc2531), a power supply and some wires. You connect them together with the dupont cables (see wiring). Optional you can connect an LED and a tactile button. This is convenient when you put the device in a housing.<br><br>
+## b.o.m.
+for this project you need:
+* a nodeMcu, Wemos d1 or similar boards with ESP8266
+* a zigbee module cc3530 or cc 2531
+* a power supply with micro usb 3A
+* 5 dupont wires (or soldering skills) <br> 
+
+Optional you can connect an LED and a tactile button. This is convenient when you put the device in a housing.<br><br>
 ![minhw](https://user-images.githubusercontent.com/12282915/170528958-0b60453e-729c-41cb-9198-3b2f78780f35.jpg)
  
 ## The ESP 
