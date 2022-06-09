@@ -1,2 +1,5 @@
 Welcome to the ESP-ECU wiki! 
-This document will explain the working of the ESP-ECU and how to build / use it
+This document will explain the working of the ESP-ECU and how to build / use it<br>
+
+![front](https://user-images.githubusercontent.com/12282915/172856632-dd62e9c4-a73a-4be2-ab52-e2f49808a9fe.jpg)
+
