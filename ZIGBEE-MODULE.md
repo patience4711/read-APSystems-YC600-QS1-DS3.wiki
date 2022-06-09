@@ -1,8 +1,16 @@
-## firmware
-We can use a cc2530 or cc2531. 
-These modules should be flashed with the firmware that has been developped for this purpose.<br>
-There are several ways to do this without the need for extra hardware. In the picture below we can see which pins are used for flashing and normal operations. The cc2531 has equivalents of these pins.<br>
-![cc2530_pins](https://user-images.githubusercontent.com/12282915/172583701-92576d9f-f4d2-4fdd-b491-e9a375babd54.jpg)
+## working
+The cc25xx zigbee module works as our zigbee coordinator. It is controlled by the ESP via its (alternative) serial port.
+
+At power-up, the coordinator is started with a series of serial commands from the host device (e.g. ESP or Raspberry pi).
+The zigbee coordinator sets up the Zigbee network and binds the slave devices (our inverters). It sends/receives wireless signals to/from our inverters.
+
+These modules have to be flashed with the firmware developped for this purpose by @kadszol (included in the download package).
+
+## flashing the cc25xx firmware
+We can make use of a cc2530 or cc2531 zigbee module. There are several ways to flash the firmware without the need for extra hardware. In the picture below we can see which pins are used for flashing and for the normal operations
+The cc2531 has equivalents of these pins.<br>
+![cc25xx_pins](https://user-images.githubusercontent.com/12282915/172829449-80158d56-6617-4c8e-bdc9-b260f87feddc.jpg)
+
  
 ## flashing with ccloader
 This is an arduino program that we can upload to an ESP. With the help of this program we can upload the firmware to our cc25xx.
@@ -13,10 +21,12 @@ When flash_cc2531 is installed we connect the zigbee to the rpi according the di
 Now we can issue some commands to erase and flash the module.
 When successfully flashed we reconnect the cc25xx to our ESP.
 <br>
-![flash_cc2530](https://user-images.githubusercontent.com/12282915/172584026-4dde58d8-e7a5-4ee5-b662-31b31ef234ec.jpg)
+![WIRING_FLASH](https://user-images.githubusercontent.com/12282915/172839972-d65a3066-51c5-45fe-9e62-cfd8cc9f43d9.jpg)
+
 
 ## operation
 Please note that for the normal operation the cc2530 should be wired according to the picture below. 
-![WIRING_25xx](https://user-images.githubusercontent.com/12282915/172582624-394adc5a-60b0-4143-a022-2814483333bf.jpg)
+![WIRING_25xx](https://user-images.githubusercontent.com/12282915/172827645-ee785df4-2103-46e1-90ed-cf2f6ea5b6f3.jpg)
+
 
 
