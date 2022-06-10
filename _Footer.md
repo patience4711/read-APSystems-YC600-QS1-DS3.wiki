@@ -1,2 +1,2 @@
-[testing /debugging](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/TESTING-AND-DEBUGGING) ||
+[inverters](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/INVERTERS) || [testing /debugging](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/TESTING-AND-DEBUGGING) ||
 [zigbee module](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/ZIGBEE-MODULE)
