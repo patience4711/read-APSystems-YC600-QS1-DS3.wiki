@@ -9,8 +9,7 @@ These modules have to be flashed with the firmware developped for this purpose b
 ## flashing the cc25xx firmware
 We can make use of a cc2530 or cc2531 zigbee module. There are several ways to flash the firmware without the need for extra hardware. In the picture below we can see which pins are used for flashing and for the normal operations
 The cc2531 has equivalents of these pins.<br>
-![cc25xx_pins](https://user-images.githubusercontent.com/12282915/172829449-80158d56-6617-4c8e-bdc9-b260f87feddc.jpg)
-
+![cc25xx_pins](https://user-images.githubusercontent.com/12282915/173184397-227b27eb-16fe-44ab-a42a-0e0a703d4a12.jpg)
  
 ## flashing with ccloader
 This is an arduino program that we can upload to an ESP. With the help of this program we can upload the firmware to our cc25xx.
