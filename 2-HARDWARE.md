@@ -19,7 +19,7 @@ This is the component that talks wireless to the inverter via Zigbee. It transla
 Also on this component a software is running that should be flashed on it.
 There are several ways to do this, see the internet. The most convenient way is to install a small program on a Raspberry PI, connect some wires betweeen the Raspberry and the ZB and run it.
  
-## wiring
+## wiring for operations
 ![WIRING_25xx](https://user-images.githubusercontent.com/12282915/172845169-0f0d1919-620d-409a-b553-9fa77a0cb583.jpg)
 ## power supply
 You can use a wall plug power supply like in the picture, the power should be =>3W.
