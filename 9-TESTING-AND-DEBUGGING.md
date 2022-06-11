@@ -1,6 +1,8 @@
 This system has a lot of debug capabilities. There is an infopage with a variables dump that can indicate where values are wrong.
-Furtermore there is a log that shows when erroneous events occurred.
-Via the console we can do various tests and watch the debug info on the screen.
+Furtermore there is a log that shows when erroneous events occurred.<br>
+## console
+Via the console we can do various tests and watch the debug info on the screen. The console commands are always preceeded with '10;'.<br>
+When we open the console, the output of a poll shows up in the screen.
 ## zigbee commands
 The zigbee commands have the following format:
 * byte 1        FE
@@ -8,8 +10,10 @@ The zigbee commands have the following format:
 * byte 3 and 4  the command
 * byte 5 --->   the data
 * last byte(s)  checksum 
+
 When we issue a command via console this only contains the command and the data e.g. 10;zbt=2710AABBCC.
-The 'FE', length and checksum are added by the software. look at sendCmd.
+The 'FE', length and checksum are added by the software. Examen 'sendCmd' in the output.
+
 ## 10;DIAG
 if you issue this command, the console shows extended debug output. The answer = 'set diagnose to 1'.
 ## Zigbee loopback
@@ -17,11 +21,13 @@ To test if the zigbee module is correctly wired, we can issue a zigbee command l
 * going to send a teststring, len=17
 * sendCmd = FE032710AABBCCE9
 * answer FE036710AABBCCA9
+
 In this case the data sent (AABBCC) was returned, so the serial communication is correct.<br>
 When there is no text after 'answer', there is no answer.
 ## polling
 We can poll manually to see the issued command and the extracted inverter data.
 If we want to poll inverter 0 we issue '10;poll=0'
-
+## tricks
+We can open multiple pages on the ESP_ECU webinterface. For instance if we open the console in one page and start the pairing process in another page, we can see what is happening in the console.
 
 
