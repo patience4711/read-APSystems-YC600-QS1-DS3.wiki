@@ -20,9 +20,14 @@ When the LED:<br>
 - flashes serveral times: zigbee is initialized<br>
 - goes on when pushing the button: reboot when button released.<br>
 - goes on and off when pusshing the button: Drop wifi and start AP<br> 
- ## button
-You can connect an external tactile switch to the ESP, this has the same behaviour as the on-board flash button.
-### functions of the button 
+
+ ## external button / led
+You can connect an external tactile switch to the ESP, this has the same behaviour as the on-board flash button.<br<
+An eventual external led does the same as the blue onboard led.
+
+### functions of the button / led
+The led flashes 3 times at boot, meaning that a connection to wifi is made. When it lights up continuously, the accesspoint is opened.
+<br> When the coordinator is started, the led flashes at every send command, and at a poll once.<br>
 - Reboot: Keep the button pressed, the LED goes on after a few moments.
 If you release it now, the ESP-ECU will reboot.<br>
 
