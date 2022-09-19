@@ -8,7 +8,7 @@ example:
 - 10:05hr 25Wh = 25/(time2-/-time1) = 25/300 = 0,08333(Wsec). Power Wh = energy increase(Wsec) * 3600 = 300(Wh) <br>
 
 ## polling on demand
-When the autopolling is unchecked, there is no automatic polling. You now can poll manually. If you send http://ip_of_esp-ecu?POLL=0, inverter0 gets polled. Or via a mosquitto message to the intopic '{"POLL":0}' to poll inverter 0.<br>
+When the autopolling is unchecked, there is no automatic polling. You now can poll manually. If you send http://ip_of_esp-ecu?POLL=0, inverter0 gets polled. Or via a mosquitto message to the intopic '{"poll":0}' to poll inverter 0.<br>
 
 ## polling rate
 When you would like to poll in a higher frequency than once in 5 minutes, you could do this manually. This is however not recommended. High polling rates will give you no exra valuable information. It only causes stability problems in the zigbee module.
