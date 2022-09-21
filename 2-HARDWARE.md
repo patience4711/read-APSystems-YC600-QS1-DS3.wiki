@@ -23,4 +23,4 @@ There are several ways to do this, see the internet. The most convenient way is 
 ## wiring for operations
 ![WIRING_25xx](https://user-images.githubusercontent.com/12282915/172845169-0f0d1919-620d-409a-b553-9fa77a0cb583.jpg)
 ## power supply
-You can use a wall plug power supply like in the picture, the power should be =>3W.
+You can use a wall plug power supply like in the picture, the power should be =>1A (5W).
