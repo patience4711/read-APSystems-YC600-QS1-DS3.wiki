@@ -2,7 +2,11 @@
 The software on the ESP-ECU can be renewed 'over the air' (OTA). This works as follows: Be sure you downloaded the firmwarefile on a known location on your pc/laptop. Click <span class='kleur'>'settings'</span> and <span class='kleur'>'software update'</span>. At this page you can point to the firmware file and click 'update'.
 
 ## sending data via Mosquitto:
-You should enable mosquitto in the the mosquitto page. In the infopage you can check the state of mosquitto (should be connected).
+You should enable mosquitto in the the mosquitto page. You can do this by choosing an mqtt format. In the infopage you can check the state of mosquitto (should be connected).
 
-The results of the polling are sent via Mosquitto. If your out topic is 'domoticz/in', the mosquitto message will have the form {"inv_serial" : "xxxxxxxxxxxx","idx" : xxx, "nvalue" : 0,"svalue" : "90;2975.00"} so it contains also the idx of the inverter. This idx is used by Domoticz to identify the device.
-If you have a topic other than domoticz/in, the mqtt json will be: {"inv_serial":"123456789012","temp":"12,3","p0":"123","p1":"123","p2":"123","p3":"123","energy":"345"}   
+The results of the polling are sent via Mosquitto. If your format is 1, the mosquitto message will have the form {"inv_serial" : "xxxxxxxxxxxx","idx" : xxx, "nvalue" : 0,"svalue" : "90;2975.00"} so it contains also the idx of the inverter. This idx is used by Domoticz to identify the device.<br>
+Other formats are:<br>
+format 2:{"inv_serial":"123456789012","temp":"12,3","p0":"123","p1":"123","p2":"123","p3":"123","energy":"345"} <br>
+format 3: {"inv_serial":"408000158211","acv":226.2,"freq":50.0,"temp":18.0,"dcv":[36.8,37.0],"dcc":[4.3,3.0],"pwr":[123.4,123.5],"en":[174.35,178.44]}<br>
+format 4: {"inv_serial":"408000158211","acv":226.2,"freq":50.0,"temp":18.0,"ch0":[dc-volt,dc-current,power,enenergy],"ch1":[37.0,3.0,123.5,178.44], totals[power, energy]}<br>
+For inverters with 4 channels these formats are extended with the other 2 channels.
