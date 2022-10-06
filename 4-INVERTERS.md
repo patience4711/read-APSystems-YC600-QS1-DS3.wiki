@@ -1,6 +1,6 @@
 ## registering
 Your inverters have to be registered to the system. Open the page inverters, click add and fill up the relevant data.
-The serial nr is important and has 12 characters. Check how many panels you have connected to the inverter. 
+The serial nr is important and has 12 characters. You can find it on a sticker on your inverter. Put a check at each channel that has a solar panel connected. 
 Now click save, the inverter will be saved and the ESP-ECU reboots. 
 ## pairing
 The inverter must be binded (paired) to the Zigbee network. When you go back to the menu 'inverters' you can see which inverters are registered. In the status field you can also see if they are paired. When paired there is an id in this field, e.g. 0x12AB. 
