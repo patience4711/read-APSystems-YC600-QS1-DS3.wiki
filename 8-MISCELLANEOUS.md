@@ -1,5 +1,6 @@
 ## SOFTWARE UPDATE:
-The software on the ESP-ECU can be renewed 'over the air' (OTA). This works as follows: Be sure you downloaded the firmwarefile on a known location on your pc/laptop. Click <span class='kleur'>'settings'</span> and <span class='kleur'>'software update'</span>. At this page you can point to the firmware file and click 'update'.
+The software on the ESP-ECU can be renewed 'over the air' (OTA). This works as follows: Be sure you downloaded the firmwarefile on a known location on your pc/laptop. Click <span class='kleur'>'settings'</span> and <span class='kleur'>'software update'</span>. At this page you can point to the firmware file and click 'update'.<br>
+Please note that this method only replaces the software on the ESP, not on the zigbee module.
 
 ## sending data via Mosquitto:
 You should enable mosquitto in the the mosquitto page. You can do this by choosing an mqtt format. In the infopage you can check the state of mosquitto (should be connected).
