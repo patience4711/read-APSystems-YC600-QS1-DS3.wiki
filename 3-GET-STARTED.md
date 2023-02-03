@@ -1,6 +1,6 @@
 ## preparations
-You should have the hardware ready with software installed ([see hardware](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/HARDWARE)) <br>
-Now you can power up the ESP_ECU.
+You should have the hardware ready with software installed ([see hardware](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/HARDWARE)). <br>
+Now you can power up the ESP_ECU. If your ESP already has wificredentials you should wipe these first. 
 ## connect to wifi network
 If your device is powered the first time, the led lights up continuously. This means that it is not connected to a network and an accesspoint is opened. Open the network settings on a pc/laptop/smartphone and connect to a network 'ESP-ECU'. When prompted for a passwd this is 123456789. When connected, open a webbrowser and go to '192.168.4.1
 Now you'l get a form where you can fill-up your wifi credentials and your user password. (this is standard 0000). Follow the on-line instructions, when done your ESP-ECU is connected and you'l know its ip. The led flashes 3 times at reboot, this means that there is a wifi connection. Now the esp is starting the zigbee coordinator which is accompanied by short flashes of the led. Now connect your pc/laptop/smartphone back to your wifi. You can browse to the address of the ESP-ECU.
