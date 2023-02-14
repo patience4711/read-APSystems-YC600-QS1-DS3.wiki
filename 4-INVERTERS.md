@@ -9,7 +9,7 @@ To the left you'l see a button 'pair'. If you click this, the pairing process st
 Tip: You can open a second instance of the webinterface and go to the console. The pairing process is displayed there. Type 10;diag to see all info.
 
 ## polling
-For all information on the polling process visit the chapter [polling](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/POLLING).
+For all information on the polling process visit the chapter [polling](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/5-POLLING).
 
 ## inverter resets
 When the inverter doesn't get enough light anymore, it stops working. This can happen due to a solar eclipse or a very dark shower. Also during twilight this can happen on very cloudy days. And of course at sunset. If the inverter restarts when the lightconditions have improved, the energy value is reset to null.
