@@ -10,6 +10,14 @@ format 2:{"inv_serial":"123456789012","temp":"12,3","p0":"123","p1":"123","p2":"
 format 3: {"inv_serial":"408000158211","acv":226.2,"freq":50.0,"temp":18.0,"dcv":[36.8,37.0],"dcc":[4.3,3.0],"pwr":[123.4,123.5],"en":[174.35,178.44]}
 format 4: {"inv_serial":"408000158211","acv":226.2,"freq":50.0,"temp":18.0,"ch0":[dc-volt,dc-current,power,enenergy],"ch1":[37.0,3.0,123.5,178.44], totals[power, energy]}
 For inverters with 4 channels the other two chanels are added.
+<br>
+## values
+* temp = temperature in degrees celcius
+* acv = ac voltage
+* freq - the ac frequency 
+* p0 = power of chanel 0 in Watt 
+* dcv = dc voltage 
+* dcc = dc current 
 ## recipients
 The data is received by subscribers on the defined topic, this can be a home automation software like Domoticz or Homeassistant.
 ### Domoticz
