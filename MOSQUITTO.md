@@ -11,7 +11,7 @@ format 3: {"inv_serial":"408000158211","acv":226.2,"freq":50.0,"temp":18.0,"dcv"
 format 4: {"inv_serial":"408000158211","acv":226.2,"freq":50.0,"temp":18.0,"ch0":[dc-volt,dc-current,power,enenergy],"ch1":[37.0,3.0,123.5,178.44], totals[power, energy]}
 For inverters with 4 channels the other two chanels are added.
 ## recipients
-The data is received by subscribers on the defined topic, this can be a home automation software line Domoticz or Homeassistant.
+The data is received by subscribers on the defined topic, this can be a home automation software like Domoticz or Homeassistant.
 ### Domoticz
 In domoticz you can define a sensor for a pv unit. This sensor has an identity (idx). This idx can be filled up in the relative field in the inverter settings. This value is sent along with the data so that domoticz can see for which sensor the data is intended.
 ### Home Assistant
