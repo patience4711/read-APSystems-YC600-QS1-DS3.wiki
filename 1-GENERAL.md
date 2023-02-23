@@ -22,7 +22,7 @@ When the LED:<br>
 - goes on and off when pusshing the button: Drop wifi and start AP<br> 
 
  ## external button / led
-You can connect an external tactile switch to the ESP, this has the same behaviour as the on-board flash button.<br<
+You can connect an external tactile switch to the ESP, this has the same behaviour as the on-board flash button.<br>
 An eventual external led does the same as the blue onboard led.
 
 ### functions of the button / led
