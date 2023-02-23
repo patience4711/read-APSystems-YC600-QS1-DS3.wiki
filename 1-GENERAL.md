@@ -17,7 +17,7 @@ When the LED:<br>
 - is continuously on: An accespoint has been opened.<br>
 - flashes 3 times at boot: Wifi connected.<br>
 - flashes once: Polling is done<br>
-- flashes serveral times: zigbee is initialized<br>
+- flashes serveral times: zigbee is initializing<br>
 - goes on when pushing the button: reboot when button released.<br>
 - goes on and off when pusshing the button: Drop wifi and start AP<br> 
 
