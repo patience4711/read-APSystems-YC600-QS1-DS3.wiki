@@ -21,6 +21,7 @@ Also on this component a software is running that should be flashed on it.
 There are several ways to do this, see the internet. The most convenient way is to install a small program on a Raspberry PI, connect some wires betweeen the Raspberry and the ZB and run it. <br>For more information visit [ZIGBEE MODULE](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/6-ZIGBEE-MODULE).
  
 ## wiring for operations
-![WIRING_25xx](https://user-images.githubusercontent.com/12282915/172845169-0f0d1919-620d-409a-b553-9fa77a0cb583.jpg)
+![WIRING_25xx](https://user-images.githubusercontent.com/12282915/172845169-0f0d1919-620d-409a-b553-9fa77a0cb583.jpg)<br>
+Problems with bad connections can arise with cheap dupont cables, thats why I solder the zigbee connections.
 ## power supply
-You can use a wall plug power supply like in the picture, the power should be =>1A (5W).
+You can use a wall plug power supply like in the picture. I use a power supply of 3A.
