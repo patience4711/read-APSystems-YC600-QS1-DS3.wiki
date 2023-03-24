@@ -6,11 +6,15 @@ You should enable mosquitto in the the mosquitto page. You do this by choosing o
 ## WORKING
 The results of the pollings are sent in the chosen format. This is always a json format. For example if your chosen format is 1, the mosquitto message will have the form {"inv_serial" : "xxxxxxxxxxxx","idx" : xxx, "nvalue" : 0,"svalue" : "90;2975.00"} so it contains also the idx of the inverter. This idx is used by Domoticz to identify the device.
 Other formats are:
-format 2:{"inv_serial":"123456789012","temp":"12,3","p0":"123","p1":"123","p2":"123","p3":"123","energy":"345"}
-format 3: {"inv_serial":"408000158211","acv":226.2,"freq":50.0,"temp":18.0,"dcv":[36.8,37.0],"dcc":[4.3,3.0],"pwr":[123.4,123.5],"en":[174.35,178.44]}
-format 4: {"inv_serial":"408000158211","acv":226.2,"freq":50.0,"temp":18.0,"ch0":[dc-volt,dc-current,power,enenergy],"ch1":[37.0,3.0,123.5,178.44], totals[power, energy]}
+* format 2:{"inv_serial":"123456789012","temp":"12,3","p0":"123","p1":"123","p2":"123","p3":"123","energy":"345"}
+* format 3: {"inv_serial":"408000158211","acv":226.2,"freq":50.0,"temp":18.0,"dcv":[36.8,37.0],"dcc":[4.3,3.0],"pwr":[123.4,123.5],"en":[174.35,178.44]}
+* format 4: {"inv_serial":"408000158211","acv":226.2,"freq":50.0,"temp":18.0,"ch0":[dc-volt,dc-current,power,enenergy],"ch1":[37.0,3.0,123.5,178.44], totals[power, energy]}
+
 For inverters with 4 channels the other two chanels are added.
 <br>
+## retain flag
+The formats 3 and 4 have the retain flag set.
+
 ## values
 * temp = temperature in degrees celcius
 * acv = ac voltage
@@ -18,6 +22,11 @@ For inverters with 4 channels the other two chanels are added.
 * p0 = power of chanel 0 in Watt 
 * dcv = dc voltage 
 * dcc = dc current 
+
+## send topic
+If you define the send topic with a slash ("/") at the end, the idx of the inverter is added. So the topic becomes ****tralala/123****.
+This way you can have a separate topic for each inverter.
+
 ## recipients
 The data is received by subscribers on the defined topic, this can be a home automation software like Domoticz or Homeassistant.
 ### Domoticz
