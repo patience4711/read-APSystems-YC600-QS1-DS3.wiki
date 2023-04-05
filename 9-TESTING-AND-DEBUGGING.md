@@ -3,8 +3,13 @@ Furtermore there is a log that shows when erroneous events occurred.<br>
 ## Zigbee Signal Quality
 When the signal quality is bad, the communication may have errors. So we have to position the esp-ecu as such that the range is short and there are as few obstacles as possible. You can find the best position with the help of the signal quality value that is displayed in the infopage under 'paired inverters'.
 ## console
-Via the console we can do various tests and watch the debug info on the screen. The console commands are always preceeded with '10;'.<br>
-When we open the console, the output of a poll shows up in the screen.
+Via the console we can do various tests and watch the debug info on the screen. The console commands are always preceded with '10;'.<br>
+When we open the console, the output of a poll shows up in the screen. Some commands:
+* 10;diag // show output in the console
+* 10;poll=0 // poll inverter 0
+* 10;poll=9 // poll all inverters
+* 10;zbt=xxxx // send a zigbee command, e.g. 10;zbt=2101 sends a ping<br>
+<br>Click help to see more commands.
 ## zigbee commands
 The zigbee commands have the following format:
 * byte 1        FE
