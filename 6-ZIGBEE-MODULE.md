@@ -1,5 +1,5 @@
 ## working
-The cc25xx zigbee module works as our zigbee coordinator. It is controlled by the ESP via its (alternative) serial port.
+The cc25xx zigbee module works as our zigbee coordinator. It is controlled by the ESP32 via its serial2 port.
 
 At power-up, the coordinator is started with a series of serial commands from the host device (e.g. ESP or Raspberry pi).
 The zigbee coordinator sets up the Zigbee network and binds the slave devices (our inverters). It sends/receives wireless signals to/from our inverters.
