@@ -20,9 +20,15 @@ The zigbee commands have the following format:
 
 When we issue a command via console this only contains the command and the data e.g. 10;zbt=2710AABBCC.
 The 'FE', length and checksum are added by the software. Examen 'sendCmd' in the output.
+## test serial port
+If you want to be sure that the serial port on your ESP board is working, you can connect Rx and Tx with a dupont wire. Now open the console, type 10;diag, diagNose should be set to 1. Now type 10;zbt=12AB24. Your message (converted zo a zigbee message) will be echoed back.## test serial port
 
 ## 10;DIAG
 if you issue this command, the console shows extended debug output. The answer = 'set diagnose to 1'.
+
+## test serial port ##
+If you want to be sure that the serial port on your ESP board is working, you can connect Rx and Tx with a dupont wire. Now open the console, type **10;diag**, diagNose should be set to 1. Now type **10;zbt=12AB24**. Your message (converted zo a zigbee message) will be echoed back.
+
 ## Zigbee loopback
 To test if the zigbee module is correctly wired, we can issue a zigbee command like '10;zbt=2710AABBCC'. The console shows:
 * going to send a teststring, len=17
@@ -33,7 +39,7 @@ In this case the data sent (AABBCC) was returned, so the serial communication is
 When there is no text after 'answer', there is no answer.
 ## polling
 We can poll manually to see the issued command and the extracted inverter data.
-If we want to poll inverter 0 we issue '10;poll=0'
+If we want to poll inverter 0 we issue **10;poll=0**.
 ## tricks
 We can open multiple pages on the ESP_ECU webinterface. For instance if we open the console in one page and start the pairing process in another page, we can see what is happening in the console.
 
