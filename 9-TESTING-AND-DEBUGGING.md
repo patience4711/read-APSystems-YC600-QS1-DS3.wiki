@@ -18,7 +18,7 @@ The zigbee commands have the following format:
 * byte 5 --->   the data
 * last byte(s)  checksum 
 
-When we issue a command via console this only contains the command and the data e.g. 10;zbt=2710AABBCC.
+When we issue a command via console this only contains the command and the data e.g. **10;zbt=2710AABBCC**.
 The 'FE', length and checksum are added by the software. Examen 'sendCmd' in the output.
 
 ## 10;DIAG
