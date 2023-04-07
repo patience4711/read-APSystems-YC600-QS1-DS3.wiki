@@ -20,8 +20,6 @@ The zigbee commands have the following format:
 
 When we issue a command via console this only contains the command and the data e.g. 10;zbt=2710AABBCC.
 The 'FE', length and checksum are added by the software. Examen 'sendCmd' in the output.
-## test serial port
-If you want to be sure that the serial port on your ESP board is working, you can connect Rx and Tx with a dupont wire. Now open the console, type 10;diag, diagNose should be set to 1. Now type 10;zbt=12AB24. Your message (converted zo a zigbee message) will be echoed back.## test serial port
 
 ## 10;DIAG
 if you issue this command, the console shows extended debug output. The answer = 'set diagnose to 1'.
