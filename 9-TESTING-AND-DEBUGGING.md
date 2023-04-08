@@ -1,7 +1,7 @@
 This system has a lot of debug capabilities. There is an infopage with a variables dump that can indicate where values are wrong.
 Furtermore there is a log that shows when erroneous events occurred.<br>
 ## Zigbee Signal Quality
-When the signal quality is bad, the communication may have errors. So we have to position the esp-ecu as such that the range is short and there are as few obstacles as possible. You can find the best position with the help of the signal quality value that is displayed in the infopage under 'paired inverters'.
+The zigbee signal quality value is displayed in the data page of your inverter. When the signal quality is bad, the communication may have errors. So we have to position the ESP-ECU as such that the range is short and there are as few obstacles as possible. You can also experiment with the direction of the antenna.
 ## console
 Via the console we can do various tests and watch the debug info on the screen. The console commands are always preceded with '10;'.<br>
 When we open the console, the output of a poll shows up in the screen. Some commands:
