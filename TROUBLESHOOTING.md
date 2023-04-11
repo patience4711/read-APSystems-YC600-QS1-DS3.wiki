@@ -6,3 +6,6 @@ If not, you can first flash another program, for example a basic web server, wit
 <br><br>
 
 ![flashing](https://user-images.githubusercontent.com/12282915/231171452-e34cfefd-93d9-40df-b171-68b3ca78d9d7.jpg)
+
+# UART
+If you want to be sure that the serial port on your ESP board is working, you can connect Rx and Tx with a dupont wire. Now open the console, type 10;diag, diagNose should be set to 1. Now type 10;zbt=12AB24. Your message (converted to a zigbee message) will be echo-ed back.
