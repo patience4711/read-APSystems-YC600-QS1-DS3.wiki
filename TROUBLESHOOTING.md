@@ -1,4 +1,4 @@
-# wifi
+# WIFI
 Sometimes the esp module does not want to connect to wifi. In the config portal it seems to connect and the blue led blinks 3 times but it still didn't connect. In general, if you cleanup the memory of your esp (e.g. flash something on it with the option 
 erase flash and wifi settings, ( see the picture below ) and then reflash the ESP-ECU binary, it will work.
 
