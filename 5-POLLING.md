@@ -2,7 +2,7 @@
 When in the settings 'autopolling is checked, the inverters are polled automatically with an interval of 5 minutes. The coordinator sends a command to the paired inverter and gets an answer. This answer contains an amount of general values, like temperature, AC frequency and voltage. Furthermore the values per channel like dc voltage/current and generated energy.<br>
 
 ### values
-We know the generated energy (Wh) in a period 5 minutes by subtracting the old polled energy value from the new one. From this 'energy increase' the power(W) is calculated. The energy increases are stacked in a totalEnergy variable. All these values are displayed in the webinterface.
+We know the generated energy (Wh) in a period of 5 minutes by subtracting the old polled energy value from the new one. From this 'energy increase' the power(W) is calculated. The energy increases are stacked in a totalEnergy variable. All these values are displayed in the webinterface.
 example: 
 - 10:00hr poll 1: energy1 10000Wh  time1: 300000<br>
 - 10:05hr poll 2: energy2 10025Wh   time2: 300300
