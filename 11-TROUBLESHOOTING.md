@@ -7,5 +7,8 @@ If not, as a workaround, you can first flash another program, (with Flash Size c
 
 ![flashing](https://user-images.githubusercontent.com/12282915/231171452-e34cfefd-93d9-40df-b171-68b3ca78d9d7.jpg)
 
+# zigbee
+If you can't get the coodinator up, there are several possibilities. The wiring isn't correct, the firmware on the cc25xx isn't right, The module is defective. Some things you can determine by doing a loopbacktest. If this doesn't work you should examen the wiring and you can ensure that the serial port on your esp is working (please see next chapter UART).  
+
 # UART
 If you want to be sure that the serial port on your ESP board is working, you can connect Rx and Tx with a dupont wire. Now open the console, type 10;diag, diagNose should be set to 1. Now type 10;zbt=12AB24. Your message (converted to a zigbee message) will be echo-ed back.
