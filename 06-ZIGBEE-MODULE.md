@@ -4,7 +4,7 @@ The cc25xx zigbee module works as our zigbee coordinator. It is controlled by th
 At power-up, the coordinator is started with a series of serial commands from the host device (e.g. ESP or Raspberry pi).
 The zigbee coordinator sets up the Zigbee network and binds the slave devices (our inverters). It sends/receives wireless signals to/from our inverters.
 
-These modules have to be flashed with the firmware developped for this purpose by @kadszol (included in the download package). For both modules you should flash CC2530ZNP-with-SBL.hex. The firmware for the cc2531 doesn't work.
+These modules have to be flashed with the firmware developped for this purpose by @kadszol (included in the download package). For both modules you should flash CC2530ZNP-with-SBL.hex. If you own DS3 inverters you should flash the file in the directory "CC25xxfirmware ds3".
 
 ## flashing the cc25xx firmware
 We can make use of a cc2530 or cc2531 zigbee module. They work with the same firmware. There are several ways to flash the firmware without the need for extra hardware. In the picture below we can see which pins are used for flashing and for the normal operations
