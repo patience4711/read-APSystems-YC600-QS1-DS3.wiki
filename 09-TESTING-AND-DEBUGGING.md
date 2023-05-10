@@ -22,7 +22,7 @@ When we issue a command via console this only contains the command and the data 
 The 'FE', length and checksum are added by the software. Examen 'sendCmd' in the output.
 
 ## 10;DIAG
-At boot this value = true. And for most of the console commands it is set to true. It means that all debuginfo is shown in the console. You can follow the bootup process from the moment the wifi is set. If you issue **10;diag** the value is toggled. The answer = 'set diagNose to 0/1'. You should set this to 0 when you leave the console but if you forget, it is set to 0 at a successfull healthcheck.
+At boot this value = true. And for most of the console commands it is set to true. It means that all debuginfo is shown in the console. You can follow the bootup process from the moment the wifi is set. If you issue **10;diag** the value is toggled. The answer = 'set diagNose to 0/1'. You should set this to 0 when you leave the console but if you forgot, it is set to 0 at a successfull healthcheck.
 
 ## test serial port ##
 If you want to be sure that the serial port on your ESP board is working, you can connect Rx and Tx with a dupont wire. Now type **10;zbt=12AB24**. Your message (converted to a zigbee message) will be echo-ed back.
