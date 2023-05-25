@@ -33,3 +33,6 @@ The data is received by subscribers on the defined topic, this can be a home aut
 In domoticz you can define a sensor for a pv unit. This sensor has an identity (idx). This idx can be filled up in the relative field in the inverter settings. This value is sent along with the data so that domoticz can see for which sensor the data is intended.
 ### Home Assistant
 Also a sensor must be defined. More info is available in the issues [here](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/issues/43) and [here](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/issues/57).
+
+## get data
+We can trigger the poll of an inverter by sending a json like {"poll":1} to get inverter 1 polled. The data will be returned then. This only works if autopolling (settings) is disabled.
