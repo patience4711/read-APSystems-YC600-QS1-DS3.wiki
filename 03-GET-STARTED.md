@@ -1,12 +1,12 @@
 ## preparations
 You should have the hardware ready with software installed ([see hardware](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/HARDWARE)). <br>
-Now you can power up the ESP_ECU. If your ESP already has wificredentials from a previous project you should wipe them first using the button. ([Look here])(https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/01-GENERAL#functions-of-the-button--led)
+Now you can power up the ESP_ECU. If your ESP already has wificredentials from a previous project you should wipe them first using the button. ([Look here](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/01-GENERAL#functions-of-the-button--led))
 
 ## connect to wifi network
 If your device is powered the first time, the led lights up continuously. This means that it is not connected to a network and an accesspoint is opened. Open the network settings on a pc/laptop/smartphone and connect to a network 'ESP-ECU'. When prompted for a passwd this is 123456789. When connected, open a webbrowser and go to '192.168.4.1
 Now you'l get a form where you can fill-up your wifi credentials.<br>
-**admin password** This password is needed to access the webinterface of the ESP-ECU. (default 0000).<br> 
-**security level** This value is used to set the security level. 7 will work in most cases. [See here](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/08-MISCELLANEOUS#security)<br> 
+**admin password:** This password is needed to access the webinterface of the ESP-ECU. (default 0000).<br> 
+**security level:** This value is used to set the security level. 7 will work in most cases. ([See here](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/08-MISCELLANEOUS#security))<br> 
 Follow the on-line instructions, when done your ESP-ECU is connected and you'l know its ip. The led flashes 3 times at reboot, this means that there is a wifi connection. Now the esp is starting the zigbee coordinator which is accompanied by short flashes of the led. Now connect your pc/laptop/smartphone back to your wifi. You can browse to the address of the ESP-ECU.
 
 ## settings
