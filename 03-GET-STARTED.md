@@ -12,5 +12,5 @@ Follow the on-line instructions, when done your ESP-ECU is connected and you'l k
 ## settings
 For the timekeeping it is important to provide your geographical position (google) and fill this up in the page 'time config'. The offset to GMT is also needed, in Central Europe this is +60. When DST applies in your country, check that. Now click save. In the menu item 'settings' you should provide some data too, click help for more information. Your ESP-ECU has an id in the Zigbee network that has 12 hexadecimal characters (0123456780ABCDE). The standard id will work.
 ## Zigbee coordinator
-When your Zigbee module is flashed with the right firmware and correctly wired, the coordinator wil be initialized during the boot of the ESP. Wether this is successful or not, you can check in the log or in the console (10;health).<br>
+When your Zigbee module is flashed with the right firmware and correctly wired, the coordinator wil be initialized during the boot of the ESP. Whether this is successful or not, you can check in the log or in the console (10;health).<br>
 If the coodinator is not running, you can go to ****menu->console**** and try to start the coordinator manually (click help). You can follow the process in the page. If there is no response on the serial commands you should check your wiring and issue a loopback command.
