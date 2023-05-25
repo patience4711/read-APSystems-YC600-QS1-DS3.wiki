@@ -1,6 +1,6 @@
 ## preparations
 You should have the hardware ready with software installed ([see hardware](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/HARDWARE)). <br>
-Now you can power up the ESP_ECU. If your ESP already has wificredentials from a previous project you should wipe them first using the button. ([Look here](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/1-GENERAL#functions-of-the-button--led))
+Now you can power up the ESP_ECU. If your ESP already has wificredentials from a previous project you should wipe them first using the button. ([Look here](https://github.com/patience4711/read-APSystems-YC600-QS1-DS3/wiki/01-GENERAL#functions-of-the-button--led)
 
 ## connect to wifi network
 If your device is powered the first time, the led lights up continuously. This means that it is not connected to a network and an accesspoint is opened. Open the network settings on a pc/laptop/smartphone and connect to a network 'ESP-ECU'. When prompted for a passwd this is 123456789. When connected, open a webbrowser and go to '192.168.4.1
