@@ -11,6 +11,7 @@ Now we can put it open to the world with more peace of mind. But use a strong pa
 
 ## SOFTWARE UPDATE:
 The software on the ESP-ECU can be renewed 'over the air' (OTA). This works as follows: Be sure you downloaded the firmwarefile on a known location on your pc/laptop. Click <span class='kleur'>'settings'</span> and <span class='kleur'>'software update'</span>. At this page you can point to the firmware file and click 'update'.<br>
+After the reboot you should check all your settings, as when there are changes in the filesystem, the values can get corrupt.<br>
 Please note that this method only replaces the software on the ESP, not on the zigbee module.
 
 ## request data via http:
