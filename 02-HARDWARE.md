@@ -1,7 +1,7 @@
 ## b.o.m.
 for this project you need:
 * a nodeMcu, Wemos d1 or similar boards with ESP8266
-* a zigbee module cc3530 or cc 2531
+* a zigbee module cc2530 or cc 2531
 * a power supply with micro usb 3A
 * 5 dupont wires (or soldering skills) <br> 
 
