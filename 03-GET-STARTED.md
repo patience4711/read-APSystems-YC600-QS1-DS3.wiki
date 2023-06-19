@@ -14,3 +14,6 @@ For the timekeeping it is important to provide your geographical position (googl
 ## Zigbee coordinator
 When your Zigbee module is flashed with the right firmware and correctly wired, and we have at least one inverter configured, the coordinator wil be initialized during the boot of the ESP. Whether this is successful or not, you can check in the log or in the console (10;health).<br>
 If the coodinator is not running, you can go to ****menu->console**** and try to start the coordinator manually (click help). You can follow the process in the page. If there is no response on the serial commands you should check your wiring and issue a loopback command.
+
+## Commisioning
+When booted up, the inverterdata are not available at once. The inverters must be polled twice in order to calculate the power values. The frontpage shows in what state the ESP-ECU is. After 5 minutes all the data should be available.
