@@ -1,5 +1,5 @@
 # working of the webinterface
-The webinterface shows real-time inverterdata and system state. So this has to be updated continously. This is done via requests to the server. The situations that these requests should be made are when:
+The webinterface shows real-time inverterdata and system state. So this has to be updated continuously. This is done via requests to the server. The situations that these requests should be made are when:
 * the webpage is opened or gets focus
 * there is new data available
 * the system state has changed
