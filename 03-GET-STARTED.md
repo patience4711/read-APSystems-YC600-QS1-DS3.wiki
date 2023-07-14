@@ -16,4 +16,4 @@ When your Zigbee module is flashed with the right firmware and correctly wired, 
 If the coodinator is not running, you can go to ****menu->console**** and try to start the coordinator manually (click help). You can follow the process in the page. If there is no response on the serial commands you should check your wiring and issue a loopback command.
 
 ## Commisioning
-When booted up, the inverterdata are not available at once. The inverters must be polled twice in order to calculate the power values. The frontpage shows in what state the ESP-ECU is. After 5 minutes all the data should be available.
+The webpage shows the data and status. When booted up, this data is not available at once. The inverters must be polled twice in order to calculate the power values. The frontpage shows what status the zigbee system has. When the zigbee has started, the information is refreshed. After 5 minutes all the data should be available and is automatically shown in the webpage. 
