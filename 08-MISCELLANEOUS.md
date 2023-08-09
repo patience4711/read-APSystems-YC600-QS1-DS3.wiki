@@ -17,5 +17,6 @@ The software on the ESP-ECU can be renewed 'over the air' (OTA). This works as f
 Please note that this method only replaces the software on the ESP, not on the zigbee module.
 
 ## request data via http:
-When you issue a link like ****http://ip_of_esp_ecu/get.Inverter?inv=0****, you get all data from inv0 in a json with the format: {"serial":"408000158211","freq":0.00,"temp":0.00,"avc":0.00,"dcv0":0.00,"dcc0":0.00,"pow0":0.00,"en0":0.00,"dcv1":0.00,"dcc1":0.00,"pow1":0.00,"en1":0.00,"power":0.00,"energy":0.00}<br>
+When you issue a link like ****http://ip_of_esp_ecu/get.Inverter?inv=0****, you get all data from inv0 in a json with the format: 
+{"inv":0,"name":"BALKON","polled":true,"type":0,"serial":"408000158215","sid":"3A10","freq":50,"temp":30.5,"acv":229,"sq":34.9,"pw_total":210.4,"en_total":2.15,"dcv":[34,34.9,"n/e","n/e"],"dcc":[7.9,7.7,"n/e","n/e"],"pow":[106.6,103.7,"n/e","n/e"],"en":[1081.06,1064.31,"n/e","n/e"]}<br>
 The numeric values are float. For inverters with 4 channels the other two chanels are added. 
